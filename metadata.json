@@ -1,0 +1,6 @@
+{
+  "name": "Dressmaker",
+  "description": "AI-powered Custom Tailoring Platform that extracts key tailoring information and body measurements from uploaded documents using Gemini technology, offering real-time tracking, chat, and virtual try-ons.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
